@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "d855fa7cad9c2059",
+    "id": "eb89a8b328bd9444",
     "type": "split",
     "children": [
       {
-        "id": "0d496151e9823a95",
+        "id": "bae1cc92abf236ee",
         "type": "tabs",
         "children": [
           {
-            "id": "5c62923435d60689",
+            "id": "549edd50eac7aede",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Watch It Later/笔吧十周年，盘点令我印象最深刻的10款笔记本电脑！ 1.md",
+                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "笔吧十周年，盘点令我印象最深刻的10款笔记本电脑！ 1"
+              "title": "无人惦记的角落，SCP孕育出最好的末日模板丨灵感书"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "c51600c54245968d",
+    "id": "f081080c4d2e4770",
     "type": "split",
     "children": [
       {
-        "id": "bf21ec08b7e92d6e",
+        "id": "f18513aebc23a28e",
         "type": "tabs",
         "children": [
           {
-            "id": "af0860eb8470e7ae",
+            "id": "f501266a48a390d1",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "d1a6c66bfb5f022c",
+            "id": "636d9e8eedc4e3a1",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +67,7 @@
             }
           },
           {
-            "id": "599be1b24af9eeb2",
+            "id": "85dbad42d34ea9dc",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -87,20 +87,20 @@
     "collapsed": true
   },
   "right": {
-    "id": "c208cc8b79aa152d",
+    "id": "0920fbce8d471726",
     "type": "split",
     "children": [
       {
-        "id": "898fcc98c34d372b",
+        "id": "4f0b86a827f6a3d4",
         "type": "tabs",
         "children": [
           {
-            "id": "188ccef6a7ae4a7c",
+            "id": "48cc690f38010b93",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Watch It Later/水体渲染——粗糙折射+距离场碰撞+多光源高光+玉石渲染.md",
+                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,12 +114,12 @@
             }
           },
           {
-            "id": "afb7d73a83ff2830",
+            "id": "8d227f27504fb590",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Watch It Later/水体渲染——粗糙折射+距离场碰撞+多光源高光+玉石渲染.md",
+                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -128,7 +128,7 @@
             }
           },
           {
-            "id": "f3538a865d3d2ab6",
+            "id": "4afbff72f9e4c229",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -143,12 +143,12 @@
             }
           },
           {
-            "id": "df04cfef11875541",
+            "id": "29951141beccbde4",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Watch It Later/【汗手】【汗脚】是体虚吗？多汗症怎么治？.md",
+                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -156,23 +156,12 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
-          },
-          {
-            "id": "360bddcee547c764",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 451,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
@@ -193,39 +182,8 @@
       "media-extended:Open media": false
     }
   },
-  "active": "5c62923435d60689",
+  "active": "549edd50eac7aede",
   "lastOpenFiles": [
-    "Watch It Later/笔吧十周年，盘点令我印象最深刻的10款笔记本电脑！.md",
-    "Watch It Later/笔吧十周年，盘点令我印象最深刻的10款笔记本电脑！ 1.md",
-    "Watch It Later/《复联5》前必看！《复联4》后到底发生了啥？.md",
-    "Watch It Later/“十年布局，巅峰一役”！漫威群像叙事天花板！一个响指抹掉半个宇宙的《复仇者联盟3：无限战争》.md",
-    "Watch It Later/忍了70个小时，让这结局给我干破防了【GTA6】通关吐槽.md",
-    "Watch It Later/为什么刷手机的尽头就是性瘾.md",
-    "Watch It Later/丧尸毁灭世界，少数活人反而很开心，一切珍宝全归自己了！【科幻Fans】丧尸喜剧电影《丧尸乐园》.md",
-    "Watch It Later/后弗格森时代的曼联历经8任正式主帅，梦剧场的漫长等待还再继续.md",
-    "Watch It Later/2026最受好评恐怖片！成本75万票房600倍，极度扭曲瘆人【科幻Fans  布玛】现象级恐怖片《痴迷》.md",
-    "Watch It Later/女子绕到屋后，竟看见2头恐龙在叠罗汉，这是干啥呢？【科幻Fans 布玛】 电影《逃出绝命街》.md",
-    "Watch It Later/太阳竟是宇宙级生物！操控地球生死，发射耀斑毁灭人类【科幻Fans】小说《时空低语》.md",
-    "Watch It Later/GTA6：史上最伟大游戏，竟沦为“绿帽模拟器”？【丰言疯话】.md",
-    "Watch It Later/盘点外网极其病态的黑暗网络文化.md",
-    "Watch It Later/顽劣了6年的老土狗，看能不能被顶级训犬师训好？.md",
-    "Watch It Later/连垃圾都卷起来了，中国现在非常缺垃圾？.md",
-    "Watch It Later/【混的入】—“他们为何会变成这样？”混的群体的解析与社会思考.md",
-    "Watch It Later/「科技美学体验」是谁说苹果触摸屏Mac没用？  详细分析MacBook Pro PROLED XDR优缺点.md",
-    "Watch It Later/华为养成系手机？华为OSTA星芒 O1 Pro.md",
-    "Watch It Later/老iPhone就不值得买了？他们才是真香机！.md",
-    "Watch It Later/黑哥们的语言也可以是通的——国产品牌发家史：传音手机（八）.md",
-    "Watch It Later/为什么现代男性都是短发无须？藏在胡子和头发里的进化战争.md",
-    "Watch It Later/1960年代 美国的太空热与快餐潮——食在大时代.md",
-    "Watch It Later/阵法师第一课，储物袋原理讲解.md",
-    "Watch It Later/我国阅兵史上唯一一次失误，标兵当众晕倒， 却赢得全世界的赞誉.md",
-    "Watch It Later/波切蒂诺曼联第一课遭泄密 看完后 他笑不出来 我笑了.md",
-    "Watch It Later/【GTA6】为什么媒体高分，但玩家却怨声载道？来看看这恐怖的细节和无语的优化就明白了.md",
-    "Clippings/sync.ffs_lock",
-    "Read It Later/attachments/Godot_4_Water_TEST_260516.7z",
-    "Read It Later/attachments/56c30cd808030b0a7302985a509d5f15_MD5.jpg",
-    "Read It Later/attachments/80321ec2e8172b0dd43f21120de0bca2_MD5.jpg",
-    "Read It Later/attachments/bed6993c6fd6afbd63b4a4250b65223f_MD5.jpg",
-    "Read It Later/attachments/287647cf057ad28bb507bc01ee76954f_MD5.jpg"
+    "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md"
   ]
 }

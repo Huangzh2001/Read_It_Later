@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "eb89a8b328bd9444",
+    "id": "fc787fc6895829e1",
     "type": "split",
     "children": [
       {
-        "id": "bae1cc92abf236ee",
+        "id": "7bcf535fbae09f47",
         "type": "tabs",
         "children": [
           {
-            "id": "549edd50eac7aede",
+            "id": "5d4dacacecc9efab",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Watch It Later/Open要出新套餐Pro50，拯救被5小时限额折磨的广大Plus用户.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Open要出新套餐Pro50，拯救被5小时限额折磨的广大Plus用户"
+              "title": "新标签页"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "f081080c4d2e4770",
+    "id": "ef81fbdcee574a1e",
     "type": "split",
     "children": [
       {
-        "id": "f18513aebc23a28e",
+        "id": "928d73cabd66081b",
         "type": "tabs",
         "children": [
           {
-            "id": "f501266a48a390d1",
+            "id": "5c07dd320a6a093d",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +46,7 @@
             }
           },
           {
-            "id": "636d9e8eedc4e3a1",
+            "id": "18d4baa9539194e2",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +63,7 @@
             }
           },
           {
-            "id": "85dbad42d34ea9dc",
+            "id": "cb6ef163bddabff6",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,24 +79,22 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
-    "id": "0920fbce8d471726",
+    "id": "90decf4fd6030dc0",
     "type": "split",
     "children": [
       {
-        "id": "4f0b86a827f6a3d4",
+        "id": "f0c42ef3c60ac11d",
         "type": "tabs",
         "children": [
           {
-            "id": "48cc690f38010b93",
+            "id": "ce81766bb153f95f",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,12 +108,11 @@
             }
           },
           {
-            "id": "8d227f27504fb590",
+            "id": "b708f82d4a2aef54",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -128,7 +121,7 @@
             }
           },
           {
-            "id": "4afbff72f9e4c229",
+            "id": "8ab1d09ddadae895",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -143,12 +136,11 @@
             }
           },
           {
-            "id": "29951141beccbde4",
+            "id": "aa5e4c7e702b6d4a",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Watch It Later/无人惦记的角落，SCP孕育出最好的末日模板丨灵感书.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,34 +174,6 @@
       "media-extended:Open media": false
     }
   },
-  "active": "549edd50eac7aede",
-  "lastOpenFiles": [
-    "Watch It Later/太空科幻片《冲出宁静号》，拥有智慧的“丧尸”组成舰队与人类决战！.md",
-    "Watch It Later/Open要出新套餐Pro50，拯救被5小时限额折磨的广大Plus用户.md",
-    "Watch It Later/【原声】1988年的笔记本电脑用起来是什么样的.md",
-    "Watch It Later/ChatGPT和Codex额度合并后，一条消息用掉20%额度？深度拆解四个关键问题.md",
-    "Clippings/sync.ffs_lock",
-    "Watch It Later/【古董电脑测评】妥协和追求的艺术——eMac.md",
-    "Watch It Later/强烈建议所有人尽量不要入坑外设.md",
-    "Watch It Later/2026的年度键盘我竟然会给到它......-洛斐HYZEN67真实体验分享.md",
-    "Watch It Later/极乐世界上违背大乘三法印，下违背科学能量守恒 1.md",
-    "Watch It Later/【猎奇】100多的三模成品还带旋钮，还是全五面热升华键帽。我又买贵了！.md",
-    "Watch It Later/极乐世界上违背大乘三法印，下违背科学能量守恒.md",
-    "Watch It Later/出肉率高的动物.md",
-    "Watch It Later/在极乐世界里，衣、食、住、行，都是什么样的？【生命的实相】究竟是什么？ - 仁山法师.md",
-    "Watch It Later/孩子说不要家长管，要做他自己了，怎么办  仁山法师.md",
-    "Watch It Later/《复仇者联盟5》上海观影礼观影反馈：这次值得期待吗？.md",
-    "Watch It Later/只要你礼敬过地藏菩萨，它永远管你。.md",
-    "Watch It Later/从 Obsidian、Deepseek、《原子习惯》开始 ｜ 卡片盒笔记法 ｜ 准备工作.md",
-    "Watch It Later/我给华为想了个折叠屏动画.md",
-    "Watch It Later/【讲坛系列】玄奘西游记全集 2.md",
-    "Watch It Later/【讲坛系列】玄奘西游记全集 1.md",
-    "Watch It Later/记录古印度神佛大乱斗  佛为什么异化了？【思维实验室】.md",
-    "Watch It Later/大型纪录片《差点把人类文明送回新手村的灾难》.md",
-    "Watch It Later/梁杰财罹难，冲在最前面掏钱发声、政治觉悟最高的为何是美国韩裔？.md",
-    "Watch It Later/这游戏懂什么叫“丝滑移动” - nullslop - 英语原声中配.md",
-    "Watch It Later/越南人学中文为什么快？因为“恭喜发财”这句话，他们从小就会说。.md",
-    "Watch It Later/仁山法师：这辈子成为夫妻、子女的因缘，是什么？.md",
-    "Watch It Later/只念佛不工作吃什么？.md"
-  ]
+  "active": "5d4dacacecc9efab",
+  "lastOpenFiles": []
 }

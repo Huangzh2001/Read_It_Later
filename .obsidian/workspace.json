@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ad51e76673ff9efe",
+        "id": "6f52b7d4c7c083ac",
         "type": "tabs",
         "children": [
           {
-            "id": "1845a5543c8103d2",
+            "id": "a0a00cfc2b7238a7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "正在读&正在看.md",
+                "file": "已读&已看.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "正在读&正在看"
+              "title": "已读&已看"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "bf8dff0138c07ab9",
@@ -172,8 +171,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 497.5,
-    "collapsed": true
+    "width": 497.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -193,10 +191,14 @@
       "media-extended:Open media": false
     }
   },
-  "active": "1845a5543c8103d2",
+  "active": "a0a00cfc2b7238a7",
   "lastOpenFiles": [
     "已读&已看.md",
+    "未读&未看.md",
     "正在读&正在看.md",
+    "待整理.md",
+    "Watch It Later/这些神族为啥会嘴里叼着螺纹钢，古代也有这样的科技吗_哔哩哔哩_bilibili.md",
+    "Watch It Later/【合集】一口气看完近三年来拼多多现金红包的那些离谱套路_哔哩哔哩_bilibili.md",
     "Templates/exportUrls.md",
     "如何搭建一个稍后阅读系统.md",
     "Watch It Later/The Dark Side of China’s Perfect Cars.md",
@@ -219,7 +221,6 @@
     "Watch It Later/为什么我们不再相信死者为大，地狱梗为什么越来越多？.md",
     "Watch It Later/为什么500万人痴迷 Excalidraw？手绘白板的魅力解析  Obsidian.md",
     "Watch It Later/学习历史的“四把钥匙”是什么？.md",
-    "Watch It Later/曼联米兰国米都看上的中卫西马坎什么水平？Demo版树上骑个猴.md",
-    "Watch It Later/【历史】唐朝时期的穆斯林有多猛？30年最剧烈的扩张，横跨欧亚非？伊斯兰极简史【34】.md"
+    "Watch It Later/曼联米兰国米都看上的中卫西马坎什么水平？Demo版树上骑个猴.md"
   ]
 }

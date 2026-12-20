@@ -40,3 +40,9 @@
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# ========================================
+# Read It Later V4 本地增量缓存
+# ========================================
+
+.obsidian/read-it-later-cache-v4.json

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "如何搭建一个稍后阅读系统.md",
+                "file": "Watch It Later/他是最棒的蜘蛛侠，也是“赌怪”和“恶霸”.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "如何搭建一个稍后阅读系统"
+              "title": "他是最棒的蜘蛛侠，也是“赌怪”和“恶霸”"
             }
           }
         ],
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "如何搭建一个稍后阅读系统.md",
+                "file": "Templates/exportUrls.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "如何搭建一个稍后阅读系统.md",
+                "file": "Templates/exportUrls.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -206,11 +206,16 @@
       "media-extended:Open media": false
     }
   },
-  "active": "b5de908b8e71a7b9",
+  "active": "e235656e2cb1c97c",
   "lastOpenFiles": [
-    "utils/obsidian-urls/logs/2026-12-20_22-34-02.md",
-    "Templates/exportUrls.md",
+    "utils/obsidian-urls/logs/2026-12-20_22-42-38-499.md",
     "如何搭建一个稍后阅读系统.md",
+    "Watch It Later/他是最棒的蜘蛛侠，也是“赌怪”和“恶霸”.md",
+    "utils/obsidian-urls/logs/2026-12-20_22-39-45-125.md",
+    "Templates/exportUrls.md",
+    "人生推荐看的节目合集.md",
+    "utils/obsidian-urls/notes-with-excerpt.json",
+    "utils/obsidian-urls/logs/2026-12-20_22-34-02.md",
     "Watch It Later/The Dark Side of China’s Perfect Cars.md",
     "Watch It Later/「聊聊复联5」杜姆感觉光是分析他，就已经是在过度解读.md",
     "Watch It Later/美国底层人民的预制菜超市！1块钱的牛排披萨有多离谱？.md",

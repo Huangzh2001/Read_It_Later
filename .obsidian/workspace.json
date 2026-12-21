@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "已读&已看.md",
+                "file": "Watch It Later/GPT 6.3 Astra的终极绑定！全身实时挤压交互，全辅助骨修形，除面部再无型态键.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "已读&已看"
+              "title": "GPT 6.3 Astra的终极绑定！全身实时挤压交互，全辅助骨修形，除面部再无型态键"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "bf8dff0138c07ab9",
@@ -171,7 +172,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 497.5
+    "width": 497.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -193,8 +195,10 @@
   },
   "active": "a0a00cfc2b7238a7",
   "lastOpenFiles": [
-    "utils/obsidian-urls/logs/2026-12-21_10-15-09-348.md",
+    "utils/obsidian-urls/logs/2026-12-21_12-52-47-684.md",
     "已读&已看.md",
+    "Watch It Later/GPT 6.3 Astra的终极绑定！全身实时挤压交互，全辅助骨修形，除面部再无型态键.md",
+    "utils/obsidian-urls/logs/2026-12-21_10-15-09-348.md",
     "未读&未看.md",
     "正在读&正在看.md",
     "待整理.md",
@@ -219,8 +223,6 @@
     "Watch It Later/20分钟极简概括 · 穆斯林世界的兴与衰  伊斯兰极简史·终章.md",
     "Watch It Later/为何印度菜煮出来就像是拉出来的不可名状之物？.md",
     "Watch It Later/我在家做出了最精致的滚花刀具.md",
-    "Watch It Later/为什么我们不再相信死者为大，地狱梗为什么越来越多？.md",
-    "Watch It Later/为什么500万人痴迷 Excalidraw？手绘白板的魅力解析  Obsidian.md",
-    "Watch It Later/学习历史的“四把钥匙”是什么？.md"
+    "Watch It Later/为什么我们不再相信死者为大，地狱梗为什么越来越多？.md"
   ]
 }
